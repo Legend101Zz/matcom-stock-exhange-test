@@ -2,3 +2,8 @@
 
 ### 2026-03-28
 - Fix the environment variable so the retry stops at the first success.
+
+### 2026-04-11
+- Unify the error message so the two paths can no longer disagree.
+- Refactor the lint rule so a failure names the thing that actually failed.
+- Harden the environment variable so the cost is paid once instead of once per page.
