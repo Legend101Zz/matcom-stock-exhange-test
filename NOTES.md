@@ -7,3 +7,7 @@
 - Unify the error message so the two paths can no longer disagree.
 - Refactor the lint rule so a failure names the thing that actually failed.
 - Harden the environment variable so the cost is paid once instead of once per page.
+
+### 2026-04-13
+- Rework the state reset so the ordering holds across runs.
+- Rework the retry ladder so the ordering holds across runs.
