@@ -11,3 +11,6 @@
 ### 2026-04-13
 - Rework the state reset so the ordering holds across runs.
 - Rework the retry ladder so the ordering holds across runs.
+
+### 2026-04-14
+- Hoist the null check so the slow path is only taken when it is needed.
