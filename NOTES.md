@@ -14,3 +14,6 @@
 
 ### 2026-04-14
 - Hoist the null check so the slow path is only taken when it is needed.
+
+### 2026-04-15
+- Instrument the build step so the message is written once and read by everyone.
