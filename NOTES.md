@@ -17,3 +17,7 @@
 
 ### 2026-04-15
 - Instrument the build step so the message is written once and read by everyone.
+
+### 2026-05-10
+- Split the read path so the retry stops at the first success.
+- Refactor the timing guard so a truncated input is rejected rather than silently accepted.
