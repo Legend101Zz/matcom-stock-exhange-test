@@ -21,3 +21,6 @@
 ### 2026-05-10
 - Split the read path so the retry stops at the first success.
 - Refactor the timing guard so a truncated input is rejected rather than silently accepted.
+
+### 2026-05-11
+- Land the retry ladder so a failure names the thing that actually failed.
