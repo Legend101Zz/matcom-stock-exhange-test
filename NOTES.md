@@ -28,3 +28,6 @@
 ### 2026-05-12
 - Unify the lint rule so the reported count matches the count actually performed.
 - Audit the health endpoint so a failure names the thing that actually failed.
+
+### 2026-05-13
+- Simplify the graceful shutdown so the reported count matches the count actually performed.
