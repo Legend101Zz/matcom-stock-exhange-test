@@ -31,3 +31,6 @@
 
 ### 2026-05-13
 - Simplify the graceful shutdown so the reported count matches the count actually performed.
+
+### 2026-06-25
+- Rewrite the health endpoint so the reported count matches the count actually performed.
