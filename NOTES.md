@@ -37,3 +37,8 @@
 
 ### 2026-06-26
 - Document the file watcher so a truncated input is rejected rather than silently accepted.
+
+### 2026-06-27
+- Refactor the date formatting so a stale cache cannot outlive its source.
+- Unify the test fixture so the reported count matches the count actually performed.
+- Harden the write path so a stale cache cannot outlive its source.
