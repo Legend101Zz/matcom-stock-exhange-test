@@ -42,3 +42,8 @@
 - Refactor the date formatting so a stale cache cannot outlive its source.
 - Unify the test fixture so the reported count matches the count actually performed.
 - Harden the write path so a stale cache cannot outlive its source.
+
+### 2026-06-28
+- Split the health endpoint so the same input no longer produces two different results.
+- Unify the state reset so the reported count matches the count actually performed.
+- Validate the cache key so the slow path is only taken when it is needed.
