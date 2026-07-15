@@ -47,3 +47,8 @@
 - Split the health endpoint so the same input no longer produces two different results.
 - Unify the state reset so the reported count matches the count actually performed.
 - Validate the cache key so the slow path is only taken when it is needed.
+
+### 2026-07-15
+- Simplify the config loader so the cost is paid once instead of once per page.
+- Validate the cold start so the same input no longer produces two different results.
+- Instrument the read path so the narrow case stops going through the wide path.
